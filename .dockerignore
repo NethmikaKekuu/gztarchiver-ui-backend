@@ -1,0 +1,58 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Docs
+*.md
+docs/
+
+# Secrets (.env is intentionally baked into the image so the container is self-contained)
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Python artifacts
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+.venv1/
+venv/
+ENV/
+
+# Tool caches (tests/ is included so CI can run pytest inside the container)
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Logs / temp / backups
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+backups/
+
+# Docker files
+Dockerfile*
+docker-compose*.yml
+docker-compose*.yaml
+.dockerignore
